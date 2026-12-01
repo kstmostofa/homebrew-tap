@@ -4,6 +4,7 @@
 
 ```sh
 brew install kstmostofa/tap/reclaim             # the reclaim command
+brew trust kstmostofa/tap                       # once, before installing the app
 brew install --cask kstmostofa/tap/reclaim-app  # the app
 ```
 
